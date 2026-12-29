@@ -74,5 +74,5 @@ URL: <a href="https://cakesrusdashboard.onrender.com/">View Project</a>
   <li>☎ 08067852735</li>
   <li>🟢 08067852735</li>
   <li>✉ graceagu0000@gmail.com</li>
-  <li><a href="" download>Download CV</a></li>
+  <li><a href="SoftwareDevResume.pdf" download>Download CV</a></li>
 </ul>
