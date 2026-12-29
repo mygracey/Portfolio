@@ -55,4 +55,4 @@ URL: <a href="https://polykit-lp2e.onrender.com/">View Project</a>
 <br>
 URL: <a href="https://starlite-schoolapp-edu.onrender.com/">View Project</a>
 <br>
-![image](https://starlite-schoolapp-edu.onrender.com)
+![image](starlite-schoolapp-edu.onrender.com_desktop_version.png)
