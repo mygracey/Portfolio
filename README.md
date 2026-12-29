@@ -60,12 +60,10 @@ URL: <a href="https://starlite-schoolapp-edu.onrender.com/">View Project</a>
 <p>This is modern, responsive Dashboard Prototype designed to provide an organized view of information and simplify navigation through a clean, user-friendly layout</p>
 <br>
 URL: <a href="daraxdashboard.onrender.com">View Project</a>
-<br>
 ![image](daraxdashboard.onrender.com_dashboard_desktop_version.png)
 
 <h3>CakesRus Dashbaord Prototype</h3>
 <p>This is a modern, responsive Dashboard Prototype for a Cake Business providing an organized view of information and simplify navigation through a clean, user-friendly layout</p>
 <br>
 URL: <a href="https://cakesrusdashboard.onrender.com/">View Project</a>
-<br>
 ![image](cakesrusdashboard.onrender.com_desktop_version.png)
