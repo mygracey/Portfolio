@@ -39,21 +39,18 @@
 This app was designed to simplify school fees payment processes for Parents and Guardians alike eliminating the to visit the School physically to perform such transactions.
 <br>
 URL: <a href="https://schoolfeespaymentportal.onrender.com/">View Project</a>
-
 ![image](schoolfeespaymentportal.onrender.com_desktop_version.png)
 
 <h3>PolyKit Web App</h3>
 <p>PolyKit is an all-one productivity web application designed to bring everyday utility tools together in one convenient platform. It allows users to perform different tasks, such as Calculations, Currency Conversions, BMI Calculations, Task Management, Note-taking without switching between multiple applications.</p>
 <br>
 URL: <a href="https://polykit-lp2e.onrender.com/">View Project</a>
-
 ![image](polykitDesktop.png)
 
 <h3>Starlite School App (Prototype)</h3>
 <p>This is also School Fees Payment Web App, designed to simplify School Fees Payment processes. It features a clean and responsive web layout with Firebase Authentication and Web3 for the customer Contact form.</p>
 <br>
 URL: <a href="https://starlite-schoolapp-edu.onrender.com/">View Project</a>
-
 ![image](starlite-schoolapp-edu.onrender.com_desktop_version.png)
 
 <h3>Darax Dashboard School Dashboard Protoype</h3>
