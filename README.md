@@ -56,3 +56,10 @@ URL: <a href="https://polykit-lp2e.onrender.com/">View Project</a>
 URL: <a href="https://starlite-schoolapp-edu.onrender.com/">View Project</a>
 <br>
 ![image](starlite-schoolapp-edu.onrender.com_desktop_version.png)
+
+<h3>Darax Dashboard School Dashboard Protoype</h3>
+<p>This is modern, responsive dashboard Prototype designed to provide an organized view of information and simplify navigation through a clean, user-friendly layout</p>
+<br>
+URL:<a href="daraxdashboard.onrender.com"></a>a>
+<br>
+![image](daraxdashboard.onrender.com_dashboard_desktop_version.png)
