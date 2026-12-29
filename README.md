@@ -1,3 +1,34 @@
-<h2>About Me</h2>
+<h1>About Me</h1>
 <p>Hi there🖐, My name is Grace, and I am a Software Developer and Technical Mentor. I am very passionate about imparting tech enthusiast with my knowledge base in tech. I also enjoy turning design concepts into clean, responsive and functional web apps.</p>
 
+<h2>Technical Skills</h2>
+<h3>Frontend Development</h3>
+<ul>
+  <li>HTML5</li>
+  <li>CSS3</li>
+  <li>Javascript</li>
+  <li>React.Js</li>
+  <li>Bootstrap</li>
+  <li>Responsive Web Design</li>
+</ul>
+
+<h3>Backend & Database Integration</h3>
+<ul>
+  <li>Firebase Authentication</li>
+  <li>Firebase Realtime Database</li>
+  <li>CRUD Operations</li>
+  <li>User Authentication and Authorization</li>
+  <li>Data Persistence</li>
+</ul>
+
+<h3>Other Technical Competencies</h3>
+<ul>
+  <li>Component-Based Development</li>
+  <li>React Hooks</li>
+  <li>Conditional Rendering</li>
+  <li>State Management</li>
+  <li>REST API Fundamentals</li>
+  <li>Dashboard Development</li>
+  <li>Form Validation</li>
+  <li>Git & Github</li>
+</ul>
