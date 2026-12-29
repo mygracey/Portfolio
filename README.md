@@ -36,6 +36,6 @@
 
 <h2>Featured Projects</h2>
 <h3>Shiloh School Fees Online Payment Web App (Prototype)</h3>
-** This app was designed to simplify school fees payment processes for Parents and Guardians alike eliminating the to visit the School physically to perform such transactions**
+This app was designed to simplify school fees payment processes for Parents and Guardians alike eliminating the to visit the School physically to perform such transactions
 
 ![image]()
