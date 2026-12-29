@@ -39,3 +39,8 @@
 This app was designed to simplify school fees payment processes for Parents and Guardians alike eliminating the to visit the School physically to perform such transactions
 <br>
 ![image](schoolfeespaymentportal.onrender.com_desktop_version.png)
+
+<h3>PolyKit Web App</h3>
+<p>PolyKit is an all-one productivity web application designed to bring everyday utility tools together in one convenient platform. It allows users to perform different tasks, such as Calculations, Currency Conversions, BMI Calculations, Task Management, Note-taking without switching between multiple applications.</p>
+<br>
+![image](polykitDesktop.png)
