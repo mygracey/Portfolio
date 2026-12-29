@@ -67,3 +67,12 @@ URL: <a href="daraxdashboard.onrender.com">View Project</a>
 <br>
 URL: <a href="https://cakesrusdashboard.onrender.com/">View Project</a>
 ![image](cakesrusdashboard.onrender.com_desktop_version.png)
+
+
+<h2>Contact Section</h2>
+<ul>
+  <li>☎ 08067852735</li>
+  <li>🟢 08067852735</li>
+  <li>✉ graceagu0000@gmail.com</li>
+  <li><a href="" download>Download CV</a></li>
+</ul>
